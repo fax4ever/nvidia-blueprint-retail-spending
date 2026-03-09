@@ -30,7 +30,7 @@ Before the application can function properly, ensure you have:
    oc start-build chain-server --from-dir=./chain_server --follow
 
    # Catalog Retriever (IMPORTANT: Build from repo root to include product data)
-   oc start-build catalog-retriever --from-dir=. --follow
+   oc start-build catalog-retriever --from-dir=./catalog-retriever --follow
 
    # Memory Retriever
    oc start-build memory-retriever --from-dir=./memory_retriever --follow

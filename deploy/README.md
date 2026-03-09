@@ -144,7 +144,7 @@ oc start-build chain-server --from-dir=./chain_server --follow
 
 # IMPORTANT: catalog-retriever must be built from repo root to include shared/ data
 oc new-build --name=catalog-retriever --binary --strategy=docker
-oc start-build catalog-retriever --from-dir=. --follow
+oc start-build catalog-retriever --from-dir=./catalog-retriever --follow
 
 oc new-build --name=memory-retriever --binary --strategy=docker
 oc start-build memory-retriever --from-dir=./memory_retriever --follow
@@ -238,7 +238,7 @@ oc start-build chain-server --from-dir=./chain_server --follow
 # Catalog Retriever - Product search service
 # Build from repo root to include product data in shared/ folder
 oc new-build --name=catalog-retriever --binary --strategy=docker
-oc start-build catalog-retriever --from-dir=. --follow
+oc start-build catalog-retriever --from-dir=./catalog-retriever --follow
 
 # Memory Retriever - Conversation memory service
 oc new-build --name=memory-retriever --binary --strategy=docker
